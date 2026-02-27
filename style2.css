@@ -1,0 +1,132 @@
+/* RESET */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ================= HEADER ================= */
+
+.header-wrapper {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-nav {
+    display: flex;
+    justify-content: space-between;
+    width: 45%;
+}
+
+.header-link {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    border: darkgreen 2px solid;
+    padding: 9px;
+    background-color: #76b900;
+    transition: 0.3s ease;
+}
+
+.header-link:hover {
+    background-color: darkgreen;
+    color: white;
+}
+
+/* ================= HERO / WELCOME SECTION ================= */
+
+#welcome {
+    position: relative;
+    height: 650px;
+    background-image: url(./images/vegetable.png) ;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    filter: blur;
+}
+
+/* Sötét overlay */
+#welcome::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, rgba(0,0,0,0.65), rgba(0,0,0,0.25));
+    z-index: 0;
+    filter: blur(8px);
+}
+
+.welcome-text {
+    position: relative;
+    z-index: 1;
+    color: white;
+    padding-left: 80px;
+    max-width: 600px;
+}
+
+.welcome-text h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.text1 {
+    font-size: 22px;
+    line-height: 1.4;
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+    background-color: #000;
+    height: 400px;
+    display: flex;
+    align-items: center;
+}
+
+.footer-wrapper {
+    width: 90%;
+    margin: 0 auto;
+}
+
+.footer-flex {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-item {
+    width: 30%;
+}
+
+.footer-title {
+    font-size: 22px;
+    line-height: 26px;
+    padding-bottom: 12px;
+    font-weight: bold;
+    color: #eee;
+    border-bottom: 1px solid #747474;
+}
+
+.footer-nav {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-link {
+    font-size: 16px;
+    line-height: 30px;
+    color: #76b900;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-link:hover {
+    color: white;
+}

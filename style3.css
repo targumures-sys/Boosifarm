@@ -1,0 +1,40 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+.header-wrapper {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-nav {
+    display: flex;
+    justify-content: space-between;
+    width: 45%;
+}
+
+.header-link {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    border: darkgreen 2px solid;
+    padding: 9px;
+    background-color: #76b900;
+    transition: 0.3s ease;
+}
+
+.header-link:hover {
+    background-color: darkgreen;
+    color: white;
+}
+.text1 {
+    font-size: xx-large;
+}

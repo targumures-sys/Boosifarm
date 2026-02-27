@@ -1,0 +1,201 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "Arial";
+}
+
+.header-wrapper {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-nav {
+    display: flex;
+    justify-content: space-between;
+    width: 45%;
+}
+
+.header-link {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    border: darkgreen 2px solid;
+    padding: 9px;
+    background-color: #76b900;
+}
+.header-link:hover {
+    background-color: darkgreen;
+    color: white;
+}
+#welcome {
+    background-image: 
+    url(./images/veggie.png);
+    background-size: cover;
+    height: 650px;
+    background-position: 50%;
+}
+
+.welcome-text {
+    color: white;
+    font-size: 20px;
+    text-align: start;
+    padding-top: 200px;
+    padding-left: 50px;
+}
+
+h1 {
+    color: white;
+    font-size: 30px;
+}
+
+.text1 {
+    color: white;
+    font-size: 20px;
+    padding-top: 20px;
+}
+
+button {
+    width: 100px;
+    height: 45px;
+    border: #76b900;
+}
+
+
+#details-button {
+    background-color: darkgreen;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 4px;
+    margin-top: 20px;
+}
+#products {
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+#products h2 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+.products-wrapper {
+    width: 80%;
+    margin: 0 auto;
+}
+.products-flex {
+    display: flex;
+    justify-content: space-between;
+}
+.products-item {
+    width: 30%;
+    box-shadow: 0 0 2px 0 rgb(43, 43, 43);
+    height: 420px;
+    cursor: pointer;
+}
+.products-title {
+    font-size: 18px;
+    padding: 15px 20px;
+    color: #1a1a1a;
+    line-height: 22.5px;
+}
+.products-text {
+    padding: 0px 20px;
+    line-height: 24px;
+    font-size: 16px;
+}
+.products-img {
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+    display: block;
+}
+.products-item:hover {
+    box-shadow: 0 0 15px 0px black;
+}
+#news {
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+#news h2 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+.news-wrapper {
+    width: 80%;
+    margin: 0 auto;
+}
+.news-flex {
+    display: flex;
+    justify-content: space-between;
+}
+.news-item {
+    width: 26%;
+    box-shadow: 0 0 2px 0 rgb(43, 43, 43);
+    height: 380px;
+    cursor: pointer;
+}
+.news-item:hover {
+    box-shadow: 0 0 15px 0px black;
+}
+.news-img {
+    border-radius: 2px 2px 0 0;
+    width: 100%;
+    height: 166px;
+}
+.news-title {
+    font-size: 18px;
+    padding: 15px 20px;
+    color: #1a1a1a;
+    line-height: 22.5px;
+}
+.news-text {
+    padding: 0px 20px;
+    line-height: 24px;
+    font-size: 16px;
+}
+footer {
+    background-color: #000;
+    height: 400px;
+}
+.footer-wrapper {
+    width: 90%;
+    margin: 0 auto;
+}
+.footer-flex {
+    display: flex;
+    justify-content: space-between;
+}
+.footer-item {
+    width: 30%;
+    margin-top: 40px;
+}
+.footer-title {
+    font-size: 22px;
+    line-height: 26px;
+    text-align: left;
+    padding-bottom: 12px;
+    font-weight: bold;
+    color: #eee;
+    border-bottom: 1px solid #747474;
+    text-transform: none;
+}
+.footer-nav {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+}
+.footer-link {
+    font-size: 16px;
+    line-height: 30px;
+    color: #76b900;
+    text-decoration: none;
+}
